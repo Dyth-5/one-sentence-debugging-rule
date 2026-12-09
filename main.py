@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """The One-Sentence Debugging Rule.
 
-One rule for a real trap: the bug that vanishes when you add
+One rule for a real trap every debugger meets: the bug that vanishes when you add
 logging is a race condition. The move: timestamps and thread ids
-first, and never trust a fix you cannot make fail again on demand.
+first, fix second, and never trust a fix you cannot make fail again on demand.
 """
 import os
 
